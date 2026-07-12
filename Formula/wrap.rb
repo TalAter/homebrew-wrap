@@ -34,10 +34,7 @@ class Wrap < Formula
 
   def install
     bin.install "wrap"
-    generate_completions_from_executable(
-      bin/"wrap", "--completion",
-      shells: [:bash, :zsh, :fish]
-    )
+    generate_completions_from_executable(bin/"wrap", "--completion")
   end
 
   def caveats
