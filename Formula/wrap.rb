@@ -10,23 +10,23 @@ class Wrap < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/talater/wrap/releases/download/v0.0.5/wrap-aarch64-apple-darwin.tar.gz"
-      sha256 "ecd525f76dea720d713fc972e43ae23cb053b415f47045fa1449915db000bf9b"
+      url "https://github.com/talater/wrap/releases/download/v0.0.6/wrap-aarch64-apple-darwin.tar.gz"
+      sha256 "26fab190c841844a346b7b21f2b5600a5f2e7ed428dc062e43f3850b4298617d"
     end
     on_intel do
-      url "https://github.com/talater/wrap/releases/download/v0.0.5/wrap-x86_64-apple-darwin.tar.gz"
-      sha256 "7e7b004576a5517e9f280f3b062e9d5cfc220b9949b731f8ea15162bee3888d2"
+      url "https://github.com/talater/wrap/releases/download/v0.0.6/wrap-x86_64-apple-darwin.tar.gz"
+      sha256 "3ca535f8f931b57dfae6148b0659e4a99a3151058c5939ebcf64c7ed9eb41f80"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/talater/wrap/releases/download/v0.0.5/wrap-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "084241c9cec88abf58143ff0109efdacf6d5d1fb92c8472cbd623fa8917f5929"
+      url "https://github.com/talater/wrap/releases/download/v0.0.6/wrap-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "92fc63fc1901874ded8cc5dd1e0e876af1114d55646b6ca68aa0c93f2a3ad4b5"
     end
     on_intel do
-      url "https://github.com/talater/wrap/releases/download/v0.0.5/wrap-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a0df867af92c1933886d55524b0f571ef7f50a19d5ab3fc5fd3e877c33b572cf"
+      url "https://github.com/talater/wrap/releases/download/v0.0.6/wrap-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "73b4fb442acd629271238e267d219b9ffb61fd418eb3340323a9958a9f666ff8"
     end
   end
 
@@ -34,10 +34,7 @@ class Wrap < Formula
 
   def install
     bin.install "wrap"
-    generate_completions_from_executable(
-      bin/"wrap", "--completion",
-      shells: [:bash, :zsh, :fish]
-    )
+    generate_completions_from_executable(bin/"wrap", "--completion")
   end
 
   def caveats
