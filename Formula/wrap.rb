@@ -10,23 +10,23 @@ class Wrap < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/talater/wrap/releases/download/v0.0.6/wrap-aarch64-apple-darwin.tar.gz"
-      sha256 "26fab190c841844a346b7b21f2b5600a5f2e7ed428dc062e43f3850b4298617d"
+      url "https://github.com/talater/wrap/releases/download/v0.0.7/wrap-aarch64-apple-darwin.tar.gz"
+      sha256 "94efbd257b116bf2edf20ab986f15380578c9b24c4b3903a30964c4c87c034f4"
     end
     on_intel do
-      url "https://github.com/talater/wrap/releases/download/v0.0.6/wrap-x86_64-apple-darwin.tar.gz"
-      sha256 "3ca535f8f931b57dfae6148b0659e4a99a3151058c5939ebcf64c7ed9eb41f80"
+      url "https://github.com/talater/wrap/releases/download/v0.0.7/wrap-x86_64-apple-darwin.tar.gz"
+      sha256 "db53782cfe192b6cfe121602ad1fd2086905b65dc656c0f8a98c2b2f711ccc05"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/talater/wrap/releases/download/v0.0.6/wrap-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "92fc63fc1901874ded8cc5dd1e0e876af1114d55646b6ca68aa0c93f2a3ad4b5"
+      url "https://github.com/talater/wrap/releases/download/v0.0.7/wrap-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "86149218d1345fd73e1aed970d73ab49279cb824d8454f4019879aafe460ef93"
     end
     on_intel do
-      url "https://github.com/talater/wrap/releases/download/v0.0.6/wrap-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "73b4fb442acd629271238e267d219b9ffb61fd418eb3340323a9958a9f666ff8"
+      url "https://github.com/talater/wrap/releases/download/v0.0.7/wrap-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4f0e21dae4792af071a663333035f38ac671e1fb6874c3cb1d15b24be943fa28"
     end
   end
 
